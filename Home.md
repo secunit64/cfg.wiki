@@ -14,6 +14,7 @@ My Start Up Script for setting up OS X:
     brew cask install clion
     brew cask install webstorm
     brew cask install pycharm
-    brew cask install alfred2
+    brew cask install alfred
+    brew cask install vagrant
     brew install nodejs
     
