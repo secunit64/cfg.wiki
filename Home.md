@@ -1,4 +1,19 @@
 My Start Up Script for setting up OS X:
 
-> 
+
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    brew tap caskroom/cask
+    brew install brew-cask
+    brew tap caskroom/versions
+    brew cask install sublime-text3
+    brew cask install google-chrome
+    brew cask install 1password
+    brew cask install iterm2
+    brew cask install atom
+    brew cask install vyprvpn
+    brew cask install clion
+    brew cask install webstorm
+    brew cask install pycharm
+    brew cask install alfred2
+    brew install nodejs
+    
