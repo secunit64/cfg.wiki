@@ -18,4 +18,6 @@ My Start Up Script for setting up OS X:
     brew cask install vagrant
     brew cask install virtualbox
     brew install nodejs
+    brew install emacs
+    brew install elixir
     
