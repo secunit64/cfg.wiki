@@ -16,5 +16,6 @@ My Start Up Script for setting up OS X:
     brew cask install pycharm
     brew cask install alfred
     brew cask install vagrant
+    brew cask install virtualbox
     brew install nodejs
     
