@@ -21,8 +21,9 @@ My Start Up Script for setting up OS X:
     brew cask install omniplan
     brew cask install omnifocus
     brew cask install texmaker
+    brew cask install go2shell
     brew install nodejs
     brew install emacs
     brew install elixir
     brew install git
-    
+    brew install postgresql
