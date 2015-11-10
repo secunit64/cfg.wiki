@@ -17,6 +17,10 @@ My Start Up Script for setting up OS X:
     brew cask install alfred
     brew cask install vagrant
     brew cask install virtualbox
+    brew cask install omnigraffle
+    brew cask install omniplan
+    brew cask install omnifocus
+    brew cask install texmaker
     brew install nodejs
     brew install emacs
     brew install elixir
