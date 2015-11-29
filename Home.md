@@ -5,6 +5,7 @@ My Start Up Script for setting up OS X:
     brew tap caskroom/cask
     brew install brew-cask
     brew tap caskroom/versions
+    brew cask install anaconda
     brew cask install sublime-text3
     brew cask install google-chrome
     brew cask install 1password
