@@ -22,6 +22,7 @@ My Start Up Script for setting up OS X:
     brew cask install omnifocus
     brew cask install texmaker
     brew cask install go2shell
+    brew cask install cuda
     brew install nodejs
     brew install emacs
     brew install elixir
