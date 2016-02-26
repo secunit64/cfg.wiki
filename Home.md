@@ -25,8 +25,10 @@ My Start Up Script for setting up OS X:
     brew cask install go2shell
     brew cask install cuda
     brew cask install spotify
+    brew cask install rstudio
     brew install nodejs
     brew install emacs
     brew install elixir
     brew install git
     brew install postgresql
+    brew install R
