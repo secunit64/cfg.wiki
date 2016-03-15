@@ -36,7 +36,7 @@ My Start Up Script for setting up OS X:
 My Script for awsgpu instance
 
 
-   sudo yum install lsb 
-   sudo yum install git
-   sudo yum install emacs
+    sudo yum install lsb 
+    sudo yum install git
+    sudo yum install emacs
    
