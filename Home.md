@@ -39,4 +39,6 @@ My Script for awsgpu instance
     sudo yum install lsb 
     sudo yum install git
     sudo yum install emacs
+    sudo yum-config-manager --enable epel
+    sudo yum install Lmod
    
