@@ -34,6 +34,7 @@ My Start Up Script for setting up OS X:
     brew install R
 
 My Script for awsgpu instance
+
    sudo yum install lsb 
    sudo yum install git
    sudo yum install emacs
