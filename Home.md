@@ -26,6 +26,8 @@ My Start Up Script for setting up OS X:
     brew cask install cuda
     brew cask install spotify
     brew cask install rstudio
+    brew cask install textexpander
+    brew cask install raindropio
     brew install emacs
     brew install elixir
     brew install git
