@@ -28,6 +28,7 @@ My Start Up Script for setting up OS X:
     brew cask install rstudio
     brew cask install textexpander
     brew cask install raindropio
+    brew cask install prezi
     brew install emacs
     brew install elixir
     brew install git
