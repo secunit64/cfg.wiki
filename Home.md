@@ -34,7 +34,7 @@ My Start Up Script for setting up OS X:
     brew install git
     brew install postgresql
     brew install R
-    curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.0/install.sh | bash
+    brew install nvm
     nvm install node
 
 
