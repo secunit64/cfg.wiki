@@ -29,6 +29,8 @@ My Start Up Script for setting up OS X:
     brew cask install textexpander
     brew cask install raindropio
     brew cask install prezi
+    brew cask install skype
+    brew cask install sublime-text
     brew install emacs
     brew install elixir
     brew install git
@@ -36,6 +38,7 @@ My Start Up Script for setting up OS X:
     brew install R
     brew install nvm
     nvm install node
+
 
 
 My Script for awsgpu instance
