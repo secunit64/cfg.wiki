@@ -3,7 +3,6 @@ My Start Up Script for setting up OS X:
 
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     brew tap caskroom/cask
-    brew install brew-cask
     brew tap caskroom/versions
     brew cask install anaconda
     brew cask install sublime-text3
@@ -38,6 +37,7 @@ My Start Up Script for setting up OS X:
     brew install R
     brew install nvm
     nvm install node
+    brew install nginx
 
 
 
