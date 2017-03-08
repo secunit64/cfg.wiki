@@ -4,8 +4,8 @@ My Start Up Script for setting up OS X:
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     brew tap caskroom/cask
     brew tap caskroom/versions
+    brew tap homebrew/science
     brew cask install anaconda
-    brew cask install sublime-text3
     brew cask install google-chrome
     brew cask install 1password
     brew cask install iterm2
