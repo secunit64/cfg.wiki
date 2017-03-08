@@ -36,9 +36,9 @@ My Start Up Script for setting up OS X:
     brew install postgresql
     brew install R
     brew install nvm
-    nvm install node
     brew install nginx
-
+    nvm install node
+    apm install nuclide emmet language-elixir atomic-emacs
 
 
 My Script for awsgpu instance
