@@ -38,7 +38,10 @@ My Start Up Script for setting up OS X:
     brew install nvm
     brew install nginx
     nvm install node
+    npm install brunch -d
     apm install nuclide emmet language-elixir atomic-emacs
+    mix local.hex
+    mix archive.install https://github.com/phoenixframework/archives/raw/master/phoenix_new.ez
 
 
 My Script for awsgpu instance
