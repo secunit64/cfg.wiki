@@ -43,7 +43,7 @@ My Start Up Script for setting up OS X:
     apm install nuclide emmet language-elixir atomic-emacs
     mix local.hex
     mix archive.install https://github.com/phoenixframework/archives/raw/master/phoenix_new.ez
-
+    curl https://sh.rustup.rs -sSf | sh
 
 My Script for awsgpu instance
 
