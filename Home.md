@@ -36,8 +36,7 @@ My Start Up Script for setting up OS X:
     brew install elixir
     brew install git
     brew install postgresql
-    brew install R
-    brew install nvm
+    curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash
     brew install nginx
     nvm install node
     npm install -g brunch 
