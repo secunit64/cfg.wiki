@@ -5,6 +5,7 @@ My Start Up Script for setting up OS X:
     brew tap caskroom/cask
     brew tap caskroom/versions
     brew tap homebrew/science
+    brew tap caskroom/drivers
     brew cask install anaconda
     brew cask install google-chrome
     brew cask install 1password
@@ -24,6 +25,7 @@ My Start Up Script for setting up OS X:
     brew cask install go2shell
     brew cask install cuda
     brew cask install spotify
+    brew cask install r-app
     brew cask install rstudio
     brew cask install textexpander
     brew cask install raindropio
