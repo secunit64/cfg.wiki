@@ -28,6 +28,7 @@ My Start Up Script for setting up OS X:
     brew cask install prezi
     brew cask install skype
     brew cask install sublime-text
+    brew cask install dropbox
     brew install emacs
     brew install elixir
     brew install git
