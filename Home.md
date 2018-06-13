@@ -2,17 +2,15 @@ My Start Up Script for setting up OS X:
 
 
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-    brew tap caskroom/cask
-    brew tap caskroom/versions
+    brew tap homebrew/cask
+    brew tap homebrew/cask-versions
     brew tap homebrew/science
-    brew tap caskroom/drivers
     brew cask install anaconda
     brew cask install google-chrome
     brew cask install 1password
     brew cask install iterm2
     brew cask install atom
     brew cask install vyprvpn
-    brew cask install clion
     brew cask install webstorm
     brew cask install pycharm
     brew cask install alfred
@@ -23,11 +21,9 @@ My Start Up Script for setting up OS X:
     brew cask install omnifocus
     brew cask install texmaker
     brew cask install go2shell
-    brew cask install cuda
     brew cask install spotify
     brew cask install r-app
     brew cask install rstudio
-    brew cask install textexpander
     brew cask install raindropio
     brew cask install prezi
     brew cask install skype
@@ -36,7 +32,7 @@ My Start Up Script for setting up OS X:
     brew install elixir
     brew install git
     brew install postgresql
-    curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash
+    curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash
     brew install nginx
     nvm install node
     npm install -g brunch 
