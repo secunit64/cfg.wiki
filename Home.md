@@ -14,8 +14,7 @@ My Start Up Script for setting up OS X:
     brew cask install webstorm
     brew cask install pycharm
     brew cask install alfred
-    brew cask install vagrant
-    brew cask install virtualbox
+    brew cask install docker
     brew cask install omnigraffle
     brew cask install omniplan
     brew cask install omnifocus
@@ -31,6 +30,12 @@ My Start Up Script for setting up OS X:
     brew cask install dropbox
     brew install emacs
     brew install elixir
+    brew install sbcl
+    curl -o /tmp/ql.lisp http://beta.quicklisp.org/quicklisp.lisp
+    sbcl --no-sysinit --no-userinit --load /tmp/ql.lisp \
+       --eval '(quicklisp-quickstart:install :path ".quicklisp")' \
+       --quit
+    # for emacs slime integration - https://lisp-lang.org/learn/getting-started/
     brew install git
     brew install postgresql
     curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash
