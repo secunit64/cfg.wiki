@@ -45,18 +45,40 @@ brew cask install visual-studio-code
 brew cask install webstorm
 ```
 
-    brew install emacs
-    brew install elixir
-    brew install nginx
-    brew install git
-    brew install postgresql
-    brew install sbcl
+With `brew install`
+
+```
+brew install cmake
+brew install cookiecutter
+brew install elixir
+brew install emacs
+brew install erlang
+brew install ffmpeg
+brew install git
+brew install git-lfs
+brew install go
+brew install hdf5
+brew install ilmbase
+brew install imagemagick
+brew install kubernetes-cli
+brew install netcdf
+brew install nginx
+brew install postgresql
+brew install sbcl
+brew install wxmac
+brew install xvid
+
+```
+
+Other miscellaneous installs
+
+```
     curl -o /tmp/ql.lisp http://beta.quicklisp.org/quicklisp.lisp
     sbcl --no-sysinit --no-userinit --load /tmp/ql.lisp \
        --eval '(quicklisp-quickstart:install :path ".quicklisp")' \
        --quit
     # for emacs slime integration - https://lisp-lang.org/learn/getting-started/
-    curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash
+    curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
     nvm install node
     npm install -g brunch 
     npm install -g webpack
@@ -65,13 +87,4 @@ brew cask install webstorm
     mix local.hex
     mix archive.install https://github.com/phoenixframework/archives/raw/master/phoenix_new.ez
     curl https://sh.rustup.rs -sSf | sh
-
-My Script for awsgpu instance
-
-
-    sudo yum install lsb 
-    sudo yum install git
-    sudo yum install emacs
-    sudo yum-config-manager --enable epel
-    sudo yum install Lmod
-   
+```
