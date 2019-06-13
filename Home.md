@@ -1,33 +1,51 @@
 My Start Up Script for setting up OS X:
 
+'''
 
-    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-    brew tap homebrew/cask
-    brew tap homebrew/cask-versions
-    brew tap homebrew/science
-    brew cask install anaconda
-    brew cask install google-chrome
-    brew cask install 1password
-    brew cask install iterm2
-    brew cask install atom
-    brew cask install vyprvpn
-    brew cask install webstorm
-    brew cask install pycharm
-    brew cask install alfred
-    brew cask install docker
-    brew cask install omnigraffle
-    brew cask install omniplan
-    brew cask install omnifocus
-    brew cask install texmaker
-    brew cask install go2shell
-    brew cask install spotify
-    brew cask install r-app
-    brew cask install rstudio
-    brew cask install raindropio
-    brew cask install prezi
-    brew cask install skype
-    brew cask install sublime-text
-    brew cask install dropbox
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew tap homebrew/cask
+brew tap homebrew/cask-drivers
+brew tap homebrew/cask-versions
+brew tap homebrew/science
+brew tap homebrew/services
+
+brew cask install 1password
+brew cask install adobe-creative-cloud
+brew cask install anaconda
+brew cask install atom
+brew cask install blender
+brew cask install clion
+brew cask install docker
+brew cask install dropbox
+brew cask install espresso
+brew cask install evernote
+brew cask install go2shell
+brew cask install google-chrome
+brew cask install iterm2
+brew cask install julia
+brew cask install kindle
+brew cask install mactex
+brew cask install minikube
+brew cask install omnifocus
+brew cask install omnigraffle
+brew cask install omniplan
+brew cask install pinegrow
+brew cask install prezi
+brew cask install pycharm
+brew cask install r-app
+brew cask install raindropio
+brew cask install rstudio
+brew cask install skype
+brew cask install spotify
+brew cask install sublime-text
+brew cask install texpad
+brew cask install unity
+brew cask install vagrant
+brew cask install virtualbox
+brew cask install visual-studio-code
+brew cask install webstorm
+'''
+
     brew install emacs
     brew install elixir
     brew install nginx
