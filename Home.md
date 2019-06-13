@@ -11,9 +11,7 @@ brew tap homebrew/services
 brew cask install 1password
 brew cask install adobe-creative-cloud
 brew cask install anaconda
-brew cask install atom
 brew cask install blender
-brew cask install clion
 brew cask install docker
 brew cask install dropbox
 brew cask install espresso
@@ -29,7 +27,6 @@ brew cask install omnifocus
 brew cask install omnigraffle
 brew cask install omniplan
 brew cask install pinegrow
-brew cask install prezi
 brew cask install pycharm
 brew cask install r-app
 brew cask install raindropio
