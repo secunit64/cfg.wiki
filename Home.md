@@ -1,7 +1,6 @@
 My Start Up Script for setting up OS X:
 
-'''
-
+```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew tap homebrew/cask
 brew tap homebrew/cask-drivers
@@ -44,7 +43,7 @@ brew cask install vagrant
 brew cask install virtualbox
 brew cask install visual-studio-code
 brew cask install webstorm
-'''
+```
 
     brew install emacs
     brew install elixir
