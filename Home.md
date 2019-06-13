@@ -88,3 +88,145 @@ Other miscellaneous installs
     mix archive.install https://github.com/phoenixframework/archives/raw/master/phoenix_new.ez
     curl https://sh.rustup.rs -sSf | sh
 ```
+
+List of Applications
+
+```
+1Password 7.app
+Adobe Acrobat DC
+Adobe Acrobat Reader DC.app
+Adobe Creative Cloud
+Adobe Dimension CC
+Adobe Lightroom CC
+Adobe Lightroom Classic
+Adobe Photoshop CC 2019
+Affinity Designer.app
+Affinity Photo.app
+Affinity Publisher Beta.app
+Alfred 3.app
+AmpMe Desktop.app
+Anaconda-Navigator.app
+App Store.app
+Atom.app
+Automator.app
+Backup and Sync.app
+BibDesk.app
+Blender.app
+Blenderplayer.app
+CLion.app
+Calculator.app
+Calendar.app
+CamRanger.app
+Capo.app
+Chess.app
+Cisco
+Contacts.app
+Crestron
+Crestron AirMedia.app
+DVD Player.app
+DaisyDisk.app
+Dashboard.app
+DesktopStreamer.app
+Dictionary.app
+Docker.app
+Dropbox.app
+Epic Games Launcher.app
+Espresso.app
+Evernote.app
+FaceTime.app
+Firefox.app
+FocusTime.app
+Font Book.app
+Go2Shell.app
+Google Chrome.app
+HandBrake.app
+Hemingway Editor.app
+Image Capture.app
+Julia-1.1.app
+Keynote.app
+Kindle.app
+Launchpad.app
+Leap Motion App Home.app
+Leap Motion Orientation.app
+Leap Motion.app
+MATLAB_R2017b.app
+Magnet.app
+Mail.app
+Managed Software Center.app
+Maps.app
+Messages.app
+Microsoft Excel.app
+Microsoft OneNote.app
+Microsoft Outlook.app
+Microsoft PowerPoint.app
+Microsoft Silverlight
+Microsoft Word.app
+Mission Control.app
+Notes.app
+Numbers.app
+ON1 Photo RAW 2018
+OmniFocus.app
+OmniGraffle.app
+OmniPlan.app
+OneDrive.app
+PDF Expert.app
+Pages.app
+Papers.app
+ParaView-5.4.1.app
+Parallels Client.app
+Photo Booth.app
+Photos.app
+Pinegrow.app
+Pocket.app
+Preview.app
+Prezi Next.app
+Prezi.app
+PyCharm.app
+QuickTime Player.app
+R.app
+RStudio.app
+Raindrop.io.app
+Reminders.app
+Report Phishing.app
+Riffstation.app
+Safari.app
+Self Service.app
+Send to Kindle
+Siri.app
+Skype Meetings App.app
+Skype for Business.app
+Skype.app
+Slack.app
+Sparkle.app
+Spotify.app
+Stickies.app
+Sublime Text.app
+System Preferences.app
+TeX
+TeXShop.app
+TeamViewerQS.app
+Texpad.app
+TextEdit.app
+The Unarchiver.app
+Time Machine.app
+Tonebridge Guitar Effects.app
+Tuxera Disk Manager.app
+Unity
+Utilities
+VLC.app
+VMware Fusion.app
+Vidyo Neo.app
+Visual Studio Code.app
+VyprVPN.app
+WebStorm.app
+WhatsApp.app
+Xcode.app
+calibre.app
+iA Writer.app
+iBooks.app
+iTerm.app
+iTunes.app
+nteract.app
+zoom.us.app
+
+```
