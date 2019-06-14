@@ -39,7 +39,7 @@ brew cask install docker
 brew cask install r-app
 brew cask install rstudio
 brew cask install vmware-fusion
-
+brew cask install google-backup-and-sync
 
 
 brew cask install texpad
