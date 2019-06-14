@@ -21,22 +21,28 @@ brew cask install spotify
 brew cask install sublime-text
 brew cask install emacs
 
+#These are quick
+
+brew cask install go2shell
 brew cask install visual-studio-code
 brew cask install anaconda
-brew cask install docker
 brew cask install espresso
-brew cask install go2shell
-brew cask install julia
-brew cask install kindle
-brew cask install mactex
-brew cask install minikube
-
 brew cask install pinegrow
 brew cask install pycharm
+
+#these take time
+brew cask install julia
+brew cask install mactex
+brew cask install minikube
+brew cask install docker
 brew cask install r-app
 brew cask install rstudio
 
+
+
+
 brew cask install texpad
+brew cask install kindle
 brew cask install unity
 brew cask install vagrant
 brew cask install webstorm
