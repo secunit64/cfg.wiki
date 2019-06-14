@@ -55,6 +55,9 @@ With `brew install`
 
 ```
 brew install cmake
+brew install postgresql
+brew install sbcl
+brew install wxmac
 brew install cookiecutter
 brew install elixir
 brew install erlang
@@ -62,16 +65,10 @@ brew install ffmpeg
 brew install git
 brew install git-lfs
 brew install go
-brew install hdf5
-brew install ilmbase
-brew install imagemagick
 brew install kubernetes-cli
-brew install netcdf
 brew install nginx
-brew install postgresql
-brew install sbcl
-brew install wxmac
 brew install xvid
+
 
 ```
 
