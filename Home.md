@@ -29,6 +29,7 @@ brew cask install anaconda
 brew cask install espresso
 brew cask install pinegrow
 brew cask install pycharm
+brew cask install daisydisk
 
 #these take time
 brew cask install julia
