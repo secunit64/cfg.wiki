@@ -19,6 +19,7 @@ brew cask install google-chrome
 brew cask install skype
 brew cask install spotify
 brew cask install sublime-text
+brew cask install emacs
 
 brew cask install visual-studio-code
 brew cask install anaconda
@@ -50,7 +51,6 @@ With `brew install`
 brew install cmake
 brew install cookiecutter
 brew install elixir
-brew install emacs
 brew install erlang
 brew install ffmpeg
 brew install git
