@@ -88,7 +88,6 @@ Other miscellaneous installs
     npm install -g brunch 
     npm install -g webpack
     npm install --global generate generate-license
-    apm install nuclide emmet language-elixir atomic-emacs
     mix local.hex
     mix archive.install https://github.com/phoenixframework/archives/raw/master/phoenix_new.ez
     curl https://sh.rustup.rs -sSf | sh
