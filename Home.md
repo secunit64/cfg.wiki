@@ -69,7 +69,7 @@ brew install go
 brew install kubernetes-cli
 brew install nginx
 brew install xvid
-
+brew install libxml2
 
 ```
 
