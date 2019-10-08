@@ -36,7 +36,7 @@ brew cask install julia
 brew cask install mactex
 brew cask install minikube
 brew cask install docker
-brew cask install r-app
+brew cask install r
 brew cask install rstudio
 brew cask install vmware-fusion
 brew cask install google-backup-and-sync
