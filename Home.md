@@ -58,7 +58,7 @@ With `brew install`
 ```
 brew install cmake
 brew install postgresql
-brew install sbcl
+brew install roswell
 brew install wxmac
 brew install cookiecutter
 brew install elixir
