@@ -56,6 +56,8 @@ brew cask install blender
 With `brew install`
 
 ```
+brew install bash
+brew install fd
 brew install cmake
 brew install postgresql
 brew install roswell
