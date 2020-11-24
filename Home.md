@@ -82,8 +82,9 @@ Other miscellaneous installs
 ```
     curl -o /tmp/ql.lisp http://beta.quicklisp.org/quicklisp.lisp
     sbcl --no-sysinit --no-userinit --load /tmp/ql.lisp \
-       --eval '(quicklisp-quickstart:install :path ".quicklisp")' \
-       --quit
+         --eval '(quicklisp-quickstart:install :path "~/.quicklisp")' \
+         --eval '(ql:add-to-init-file)' \
+         --quit
     # for emacs slime integration - https://lisp-lang.org/learn/getting-started/
     curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
     nvm install node
