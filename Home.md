@@ -86,6 +86,7 @@ Other miscellaneous installs
          --eval '(ql:add-to-init-file)' \
          --quit
     # for emacs slime integration - https://lisp-lang.org/learn/getting-started/
+    sbcl --eval '(ql:quickload :quicklisp-slime-helper)' --quit
     curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
     nvm install node
     npm install -g brunch 
