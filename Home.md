@@ -7,47 +7,28 @@ brew tap homebrew/cask-drivers
 brew tap homebrew/cask-versions
 brew tap homebrew/services
 
-brew cask install 1password
-brew cask install dropbox
-brew cask install iterm2
-brew cask install evernote
-brew cask install omnifocus
-brew cask install omnigraffle
-brew cask install omniplan
-brew cask install raindropio
-brew cask install google-chrome
-brew cask install skype
-brew cask install spotify
-brew cask install sublime-text
-brew cask install emacs
+brew install 1password
+brew install iterm2
+brew install omnifocus
+brew install omnigraffle
+brew install omniplan
+brew install raindropio
+brew install google-chrome
+brew install spotify
+brew install sublime-text
+brew install emacs
 
 #These are quick
 
-brew cask install go2shell
-brew cask install visual-studio-code
-brew cask install anaconda
-brew cask install espresso
-brew cask install pinegrow
-brew cask install pycharm
-brew cask install daisydisk
+brew install go2shell
+brew install visual-studio-code
+brew install anaconda
+brew install espresso
+brew install pinegrow
+brew install daisydisk
 
 #these take time
-brew cask install julia
 brew cask install mactex
-brew cask install minikube
-brew cask install docker
-brew cask install r
-brew cask install rstudio
-brew cask install vmware-fusion
-brew cask install google-backup-and-sync
-brew cask install papers
-
-
-brew cask install texpad
-brew cask install kindle
-brew cask install unity
-brew cask install vagrant
-brew cask install webstorm
 brew cask install adobe-creative-cloud
 brew cask install blender
 
@@ -61,19 +42,14 @@ brew install fd
 brew install sphinx-doc
 brew install cmake
 brew install postgresql
-brew install roswell
-brew install wxmac
 brew install cookiecutter
 brew install elixir
 brew install erlang
 brew install ffmpeg
 brew install git
 brew install git-lfs
-brew install go
-brew install kubernetes-cli
 brew install nginx
-brew install xvid
-brew install libxml2
+brew install roswell
 
 ```
 
