@@ -28,9 +28,9 @@ brew install pinegrow
 brew install daisydisk
 
 #these take time
-brew cask install mactex
-brew cask install adobe-creative-cloud
-brew cask install blender
+brew install mactex
+brew install adobe-creative-cloud
+brew install blender
 
 ```
 
