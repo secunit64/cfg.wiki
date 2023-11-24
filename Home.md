@@ -1,11 +1,8 @@
 My Start Up Script for setting up OS X:
 
 ```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-brew tap homebrew/cask
-brew tap homebrew/cask-drivers
-brew tap homebrew/cask-versions
-brew tap homebrew/services
+/opt/homebrew/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
 
 brew install 1password
 brew install iterm2
@@ -22,6 +19,7 @@ brew install emacs
 
 brew install go2shell
 brew install visual-studio-code
+brew install pinegrow
 brew install anaconda
 brew install espresso
 brew install pinegrow
