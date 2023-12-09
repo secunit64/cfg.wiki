@@ -24,6 +24,8 @@ brew install anaconda
 brew install espresso
 brew install pinegrow
 brew install daisydisk
+brew install btop
+
 
 #these take time
 brew install mactex
